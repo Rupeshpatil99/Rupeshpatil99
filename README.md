@@ -35,7 +35,7 @@
 
 ## 🎯 Areas of Interest
 
-`Data Analytics` `Business Intelligence` `Python Development` `SQL` `Machine Learning` `AI/ML` `Backend Development` `Cloud Computing` `DevOps` `MLOps`
+`Data Analytics` `MIS executive` `Business Intelligence` `Python Development` `SQL` `Machine Learning` `AI/ML` `Backend Development` `Cloud Computing` `DevOps` `MLOps`
 
 ## 🛠️ Technical Skills
 
