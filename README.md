@@ -4,7 +4,7 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=150&section=header&text=Rupesh%20Patil&fontSize=38&fontColor=fff&animation=twinkling&fontAlignY=35"/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Aspiring+Data+Analyst;Python+%7C+SQL+%7C+Power+BI;Advanced+7C+Excel;AI%2FML+Enthusiast;Backend+%26+Cloud+Learner;Exploring+DevOps+%26+MLOps)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Aspiring+Data+Analyst;MIS+Executive;Python+%7C+SQL+%7C+Power+BI;Advanced+Excel;AI%2FML+Enthusiast;Backend+%26+Cloud+Learner;Exploring+DevOps+%26+MLOps)](https://git.io/typing-svg)
 
 <a href="https://www.linkedin.com/in/rupesh-patil-6ab86a250">
 <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
